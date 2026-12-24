@@ -85,10 +85,12 @@
     <div class="status" id="status" aria-live="polite"></div>`;
   content.replaceChildren(safe);
   document.getElementById('host').textContent = target.hostname;
-  document.getElementById('full').textContent = target.href;
-  document.getElementById('full').textContent = 'Destination URL hidden';
-    document.getElementById('status').textContent = 'Opening the destination…';
-    location.href = target.href;
+ document.getElementById('full').textContent = target.href; 
+document.getElementById('continue').addEventListener('click', () => {
+  document.getElementById('status').textContent = 'Opening the destination…';
+  location.href = target.href;
+});
+
   });
   document.getElementById('back').addEventListener('click', () => {
     document.getElementById('status').textContent = 'Cancelled. No external website was opened.';
