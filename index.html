@@ -12,11 +12,19 @@ body{
  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('./IMG_20261223_070723_401.jpg') center center / cover no-repeat fixed;
  color:white;font-family:Arial,sans-serif;padding:20px
 }
-.card{
- width:100%;max-width:520px;background:#151827;
- border:1px solid #34364c;border-radius:24px;
- padding:30px;text-align:center
+
+.card {
+  width: 90%;
+  max-width: 420px;
+  background: rgba(21, 24, 39, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #34364c;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
 }
+
 .logo{font-size:25px;font-weight:bold;letter-spacing:3px;margin-bottom:35px}
 small{color:#b8b9cc;letter-spacing:3px}
 h1{font-size:34px;margin:18px 0}
@@ -32,6 +40,22 @@ button:disabled{opacity:.4}
     display: none !important;
 }
 #error{color:#ff9cae}
+ @media (max-width: 480px) {
+  .card {
+    width: 92%;
+    max-width: 360px;
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+ }
 </style>
 </head>
 <body>
