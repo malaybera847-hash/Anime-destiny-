@@ -1,101 +1,101 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090b12">
-  <title>ANIME DESTINY — Link Gateway</title>
-  <style>
-    :root{color-scheme:dark;--bg:#080a11;--panel:#111522;--line:#252b3b;--muted:#9aa4b8;--text:#f5f7ff;--accent:#8b5cf6;--cyan:#56d8e8}
-    *{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text);background:radial-gradient(ellipse at 50% -15%,#32205b 0,transparent 43%),radial-gradient(ellipse at 100% 100%,#102c40 0,transparent 35%),var(--bg);display:grid;place-items:center;padding:24px}
-    .wrap{width:min(100%,520px)} .brand{display:flex;align-items:center;justify-content:center;gap:11px;margin-bottom:24px;letter-spacing:.16em;font-weight:850;font-size:14px}
-    .mark{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#9b6cff,#36c8d9);box-shadow:0 8px 30px #8055ff55;font-size:18px}
-    .card{background:linear-gradient(160deg,#171b2aee,#0d111cee);border:1px solid #ffffff16;border-radius:24px;padding:28px;box-shadow:0 24px 90px #0009;backdrop-filter:blur(18px)}
-    .eyebrow{text-align:center;color:#a9b4cb;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
-    h1{text-align:center;font-size:clamp(25px,6vw,34px);margin:10px 0 8px;letter-spacing:-.04em}
-    .sub{text-align:center;color:var(--muted);font-size:14px;line-height:1.6;margin:0 auto 24px;max-width:390px}
-    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:22px 0 26px}
-    .step{border:1px solid var(--line);background:#ffffff05;border-radius:13px;padding:12px 6px;text-align:center;color:#8e99ad;font-size:11px}
-    .step b{display:block;margin:0 auto 7px;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#242a3b;color:#cbd3e3;font-size:12px}
-    .step.active{border-color:#8b5cf677;background:#8b5cf612;color:#e6dcff}.step.active b{background:var(--accent);color:white}
-    .destination{border:1px solid var(--line);border-radius:15px;padding:15px;background:#080b13;margin-bottom:18px}
-    .dest-label{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:#8994aa;margin-bottom:8px}
-    .host{font-weight:700;overflow-wrap:anywhere}.full{font-size:12px;color:#aab4c7;overflow-wrap:anywhere;margin-top:6px;line-height:1.5}
-    .notice{font-size:12px;line-height:1.55;color:#aab4c7;display:flex;gap:9px;margin:16px 0 20px}
-    .notice span{color:var(--cyan);font-size:16px}
-    button{width:100%;border:0;border-radius:13px;padding:15px 18px;background:linear-gradient(100deg,#8054ed,#4a9fe8);color:white;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 10px 28px #7252e744}
-    button:disabled{opacity:.45;cursor:not-allowed}.secondary{margin-top:10px;background:#ffffff0a;border:1px solid var(--line);box-shadow:none;color:#dce3f2}
-    .status{text-align:center;color:#9aa4b8;font-size:12px;min-height:18px;margin-top:13px}
-    footer{text-align:center;color:#677187;font-size:11px;margin-top:18px}
-    .error{border:1px solid #a94d5b66;background:#a52b3a18;color:#ffc4cb;border-radius:12px;padding:14px;font-size:13px;line-height:1.5}
-    a{color:#bda8ff}
-    @media(max-width:420px){.card{padding:22px 17px}.step{font-size:10px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Destiny - Link Gateway</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;display:grid;place-items:center;
+ background:radial-gradient(circle at top,#29154c,#080b16 65%);
+ color:white;font-family:Arial,sans-serif;padding:20px
+}
+.card{
+ width:100%;max-width:520px;background:#151827;
+ border:1px solid #34364c;border-radius:24px;
+ padding:30px;text-align:center
+}
+.logo{font-size:25px;font-weight:bold;letter-spacing:3px;margin-bottom:35px}
+small{color:#b8b9cc;letter-spacing:3px}
+h1{font-size:34px;margin:18px 0}
+p{color:#b8b9cc;line-height:1.7}
+.steps{display:flex;gap:10px;margin:30px 0}
+.step{flex:1;padding:17px 5px;border:1px solid #393b52;border-radius:15px;color:#aeb0c5}
+.step.active{border-color:#9860ff;color:white;background:#29203e}
+.destination{background:#0d1020;padding:18px;border-radius:14px;overflow-wrap:anywhere;margin:20px 0}
+button{width:100%;padding:16px;border:0;border-radius:12px;background:#8755f5;color:white;font-size:16px;font-weight:bold;margin-top:12px}
+button:disabled{opacity:.4}
+#error{color:#ff9cae}
+</style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="brand"><div class="mark">✦</div><span>ANIME DESTINY</span></div>
-    <section class="card">
-      <div class="eyebrow">External link gateway</div>
-      <h1>One step away.</h1>
-      <p class="sub">Review the destination before continuing. You will leave ANIME DESTINY when you open the external website.</p>
-      <div class="steps" aria-label="Progress">
-        <div class="step active"><b>1</b>Review</div>
-        <div class="step"><b>2</b>Confirm</div>
-        <div class="step"><b>3</b>Continue</div>
-      </div>
-      <div id="content">
-        <div class="error">No valid destination was provided. Add a URL using the <code>?url=</code> query parameter.</div>
-      </div>
-    </section>
-    <footer>ANIME DESTINY · Please check external links before opening.</footer>
-  </main>
-<script>
-(() => {
-  const content = document.getElementById('content');
-  const raw = new URLSearchParams(location.search).get('url');
-  function decodeTarget(value) {
-    if (!value) return null;
-    // Accept either a normal URL or a Base64-encoded URL.
-    let candidate = value;
-    if (!/^https?:\/\//i.test(candidate)) {
-      try {
-        const normalized = candidate.replace(/-/g,'+').replace(/_/g,'/');
-        candidate = decodeURIComponent(escape(atob(normalized)));
-      } catch (_) { return null; }
-    }
-    try {
-      const u = new URL(candidate);
-      if (!['http:','https:'].includes(u.protocol) || !u.hostname) return null;
-      return u;
-    } catch (_) { return null; }
-  }
-  const target = decodeTarget(raw);
-  if (!target) return;
-  const safe = document.createElement('div');
-  safe.innerHTML = `
-    <div class="destination">
-      <div class="dest-label">Destination website</div>
-      <div class="host" id="host"></div>
-      <div class="full" id="full"></div>
-    </div>
-    <div class="notice"><span>ⓘ</span><div>Only continue if you recognize and trust this website. ANIME DESTINY does not control external websites or their content.</div></div>
-    <button id="continue">Continue to destination ↗</button>
-    <button class="secondary" id="back">Cancel</button>
-    <div class="status" id="status" aria-live="polite"></div>`;
-  content.replaceChildren(safe);
-  document.getElementById('host').textContent = target.hostname;
- document.getElementById('full').textContent = target.href; 
-document.getElementById('continue').addEventListener('click', () => {
-  document.getElementById('status').textContent = 'Opening the destination…';
-  location.href = target.href;
-});
+<div class="card">
+ <div class="logo">✦ ANIME DESTINY</div>
+ <small>EXTERNAL LINK GATEWAY</small>
+ <h1>One step away.</h1>
+ <p>Review the destination before continuing. You will leave ANIME DESTINY when you open the external website.</p>
 
-  });
-  document.getElementById('back').addEventListener('click', () => {
-    document.getElementById('status').textContent = 'Cancelled. No external website was opened.';
-  });
-})();
+ <div class="steps">
+  <div class="step active" id="s1">1<br>Review</div>
+  <div class="step" id="s2">2<br>Confirm</div>
+  <div class="step" id="s3">3<br>Continue</div>
+ </div>
+
+ <div class="destination">
+  <small>DESTINATION WEBSITE</small>
+  <h3 id="host">Checking link...</h3>
+  <p id="address"></p>
+ </div>
+
+ <p id="error"></p>
+ <button id="confirm" disabled>Confirm destination</button>
+ <button id="continue" disabled>Continue to website</button>
+</div>
+
+<script>
+const params=new URLSearchParams(location.search);
+const raw=params.get("url");
+let destination=null;
+
+const host=document.getElementById("host");
+const address=document.getElementById("address");
+const error=document.getElementById("error");
+const confirmBtn=document.getElementById("confirm");
+const continueBtn=document.getElementById("continue");
+
+function step(n){
+ [1,2,3].forEach(i=>{
+ document.getElementById("s"+i).classList.toggle("active",i===n);
+ });
+}
+
+try{
+ if(!raw) throw new Error("No destination link was provided.");
+ destination=new URL(raw);
+ if(!["https:","http:"].includes(destination.protocol))
+ throw new Error("Only HTTP and HTTPS links are allowed.");
+ host.textContent=destination.hostname;
+ address.textContent=destination.href;
+ confirmBtn.disabled=false;
+ error.textContent="";
+}catch(e){
+ host.textContent="Invalid destination";
+ error.textContent=e.message;
+}
+
+confirmBtn.onclick=()=>{
+ confirmBtn.disabled=true;
+ continueBtn.disabled=false;
+ step(2);
+};
+
+continueBtn.onclick=()=>{
+ if(!destination)return;
+ step(3);
+ location.assign(destination.href);
+};
 </script>
 </body>
 </html>
